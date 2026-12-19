@@ -1,6 +1,6 @@
 ---
 name: sigmaos-craft-film-maintenance
-description: Maintain SigmaOS-craft-film (system): Craft non-linear video editing studio for SigmaOS
+description: "Maintain SigmaOS-craft-film (system): Craft non-linear video editing studio for SigmaOS"
 ---
 
 # SigmaOS-craft-film Maintenance & Parity Skill
