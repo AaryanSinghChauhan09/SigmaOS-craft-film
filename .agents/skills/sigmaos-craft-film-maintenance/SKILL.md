@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-craft-film` code, tests, manifests, o
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "sigmafilm" |
+| **Provides** | None declared |
 | **Depends on** | None declared |
 
 ## 2. Current Status
