@@ -1,7 +1,7 @@
 # SigmaOS-craft-film
 
 - **Description:** Craft non-linear video editing studio for SigmaOS
-- **Language:** Rust · **Maturity:** Consolidated
+- **Language:** rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 2 source file(s), ~177 non-empty LOC
 - **Tests:** inline/unit tests detected
 
